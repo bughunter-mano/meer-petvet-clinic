@@ -69,11 +69,7 @@ export function HeroSection({
       {/* Spacious, Uncluttered Hero Foreground */}
       <div className="relative z-10 w-full px-4 py-16 sm:px-8 lg:px-12 xl:px-16">
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold tracking-widest text-[#F5B7A6] uppercase">
-            Meer Pet Vet Clinic • Peshawar
-          </p>
-
-          <h1 className="mt-3 font-heading text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.08]">
+          <h1 className="font-heading text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.08]">
             Healthy Pets,
             <br />
             Happy Lives
