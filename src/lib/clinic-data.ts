@@ -64,7 +64,8 @@ export const CLINIC_FACILITIES = [
   "Hospitalization",
   "Minor & Major Surgeries",
   "Professional Grooming",
-  "Pet Accessories & Quality Feed",
+  "Pet Food & Accessories Home Delivery",
+  "Scheduled Home Veterinary Visits",
 ];
 
 export function getClinicWhatsAppNumber(): string {
@@ -190,6 +191,40 @@ export const VET_SERVICES: VetService[] = [
     ],
     prepNote:
       "Call ahead on your way to the clinic so our team can prepare oxygen, IV access, and stabilization equipment before arrival.",
+  },
+  {
+    id: "home-veterinary-visit",
+    title: "Home Veterinary Visit",
+    subtitle: "Scheduled At-Home Pet Care",
+    description:
+      "Arrange a veterinary consultation and suitable non-emergency treatment for your pet at home. Visits are scheduled after the clinic confirms your location and appointment.",
+    badge: "By Appointment",
+    duration: "By arrangement",
+    highlights: [
+      "Veterinary consultation in your home",
+      "Suitable routine treatment planned with the vet",
+      "Share your location and pet's concerns when booking",
+      "Clinic confirms visit availability before the appointment",
+    ],
+    prepNote:
+      "Use the booking form or WhatsApp to share your area, preferred date, and your pet's concern. For emergencies, call the clinic instead of waiting for a home visit.",
+  },
+  {
+    id: "pet-food-accessories-delivery",
+    title: "Pet Food & Accessories Delivery",
+    subtitle: "Order for Home Delivery",
+    description:
+      "Request pet food, quality feed, and accessories for delivery. Message the clinic with the items you need and your area to confirm stock, delivery coverage, and charges.",
+    badge: "WhatsApp Orders",
+    duration: "By arrangement",
+    highlights: [
+      "Pet food and quality feed",
+      "Pet accessories",
+      "Send your requested items and location on WhatsApp",
+      "Confirm stock, delivery coverage, and charges with the clinic",
+    ],
+    prepNote:
+      "Tap Order on WhatsApp and include the food or accessories you need and your area. The clinic will confirm availability, delivery coverage, and charges.",
   },
 ];
 

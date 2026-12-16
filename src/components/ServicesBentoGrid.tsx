@@ -15,8 +15,14 @@ import {
   Clock,
   Info,
   CalendarCheck,
+  House,
+  ShoppingBag,
 } from "lucide-react";
-import { VET_SERVICES, VetService } from "@/lib/clinic-data";
+import {
+  buildWhatsAppUrl,
+  VET_SERVICES,
+  VetService,
+} from "@/lib/clinic-data";
 
 interface ServicesBentoGridProps {
   onSelectServiceForBooking: (serviceTitle: string) => void;
@@ -29,6 +35,8 @@ const SERVICE_ICONS: Record<string, React.ReactNode> = {
   "dental-grooming": <Sparkles className="h-5 w-5" />,
   "diagnostics-ultrasound": <ScanLine className="h-5 w-5" />,
   "emergency-trauma": <Siren className="h-5 w-5" />,
+  "home-veterinary-visit": <House className="h-5 w-5" />,
+  "pet-food-accessories-delivery": <ShoppingBag className="h-5 w-5" />,
 };
 
 export function ServicesBentoGrid({
@@ -221,7 +229,7 @@ export function ServicesBentoGrid({
                 <div className="rounded-lg border border-slate-200 bg-[#FAF9F6] p-4">
                   <div className="flex items-center gap-2 text-sm font-semibold text-[#0F4C5C]">
                     <Info className="h-4 w-4" />
-                    <span>Visit Preparation Note</span>
+                    <span>Service Note</span>
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
                     {activeService.prepNote}
@@ -230,18 +238,32 @@ export function ServicesBentoGrid({
               </div>
 
               <div className="border-t border-slate-200 bg-[#FAF9F6] px-6 py-4">
-                <button
-                  type="button"
-                  onClick={() => {
-                    const title = activeService.title;
-                    setActiveService(null);
-                    onSelectServiceForBooking(title);
-                  }}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#E07A5F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#c96449] cursor-pointer"
-                >
-                  <CalendarCheck className="h-4 w-4" />
-                  <span>Book {activeService.title}</span>
-                </button>
+                {activeService.id === "pet-food-accessories-delivery" ? (
+                  <a
+                    href={buildWhatsAppUrl(
+                      "Assalam-o-Alaikum Meer PetVet Clinic. I would like to order pet food or accessories for home delivery. Items: ____. My area: ____. Please confirm availability, delivery coverage, and charges."
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#25D366] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#1fb858]"
+                  >
+                    <ShoppingBag className="h-4 w-4" />
+                    <span>Order on WhatsApp</span>
+                  </a>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const title = activeService.title;
+                      setActiveService(null);
+                      onSelectServiceForBooking(title);
+                    }}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#E07A5F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#c96449] cursor-pointer"
+                  >
+                    <CalendarCheck className="h-4 w-4" />
+                    <span>Book {activeService.title}</span>
+                  </button>
+                )}
               </div>
             </motion.aside>
           </div>
