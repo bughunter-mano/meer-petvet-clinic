@@ -51,8 +51,8 @@ export const CLINIC_SOCIALS = {
   whatsappDisplay: "0303-9234115",
   instagramHandle: "@Petv.etclinic",
   instagramUrl: "https://www.instagram.com/petv.etclinic/",
-  tiktokHandle: "@Patvet.clinic",
-  tiktokUrl: "https://www.tiktok.com/@patvet.clinic",
+  tiktokHandle: "@meerpetvet",
+  tiktokUrl: "https://www.tiktok.com/@meerpetvet",
   email: "Petvetclinic25@gmail.com",
   emailUrl: "mailto:Petvetclinic25@gmail.com",
 };
