@@ -25,12 +25,14 @@ export function DoctorProfileSection({
           {/* Doctor profile card */}
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-white lg:col-span-6">
             <div className="grid h-full sm:grid-cols-12">
-              <div className="min-h-[260px] w-full sm:col-span-5">
+              <div className="min-h-[300px] w-full bg-[#E7F1F3] sm:col-span-5">
                 <ClinicPhoto
                   src={doctorImageSrc}
                   alt="Dr. Meer, Veterinarian at Meer Pet Vet Clinic Peshawar"
                   slotLabel="Dr. Meer Photo"
-                  fileHint="public/images/dr-meer.jpg"
+                  fileHint="public/images/dr-meer-transparent.png"
+                  objectFit="contain"
+                  className="h-full w-full p-2"
                 />
               </div>
 
@@ -41,7 +43,7 @@ export function DoctorProfileSection({
                       Attending Veterinarian
                     </p>
                     <h2 className="mt-1 font-heading text-2xl font-bold text-[#1E293B]">
-                      Dr. Meer, DVM
+                      Dr. Meer
                     </h2>
                     <p className="text-sm text-slate-600">
                       Meer Pet Vet Clinic • Peshawar

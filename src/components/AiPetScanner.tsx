@@ -285,7 +285,7 @@ export function AiPetScanner({ onBookFromTriage }: AiPetScannerProps) {
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
               Take or upload a clear photo of skin patches, eye or ear discharge,
               swelling, or minor wounds to check urgency before visiting our
-              Dalazak Road clinic.
+              Alnoor Plaza clinic.
             </p>
           </div>
           <p className="text-xs text-slate-500">

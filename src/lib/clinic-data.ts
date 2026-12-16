@@ -43,9 +43,11 @@ export interface FaqItem {
 export const CLINIC_PHONE_DISPLAY = "0303-9234115";
 export const CLINIC_PHONE_RAW = "+923039234115";
 export const CLINIC_EMAIL = "Petvetclinic25@gmail.com";
-export const CLINIC_ADDRESS = "Dalazak Road Near Auqaf Plaza, Peshawar";
+export const CLINIC_ADDRESS =
+  "Alnoor Plaza, Dilzak Road, near Auqaf Plaza / Sheikh Pansar (adjacent to Bata Service Shoes), Rafiq Town, Peshawar, 25000";
+export const CLINIC_ADDRESS_SHORT = "Alnoor Plaza, Rafiq Town • Peshawar";
 export const CLINIC_MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Dalazak+Road+Near+Auqaf+Plaza+Peshawar";
+  "https://www.google.com/maps/search/?api=1&query=Alnoor+Plaza%2C+Dilzak+Road%2C+near+Auqaf+Plaza+%2F+Sheikh+Pansar%2C+Rafiq+Town%2C+Peshawar+25000";
 
 export const CLINIC_SOCIALS = {
   whatsappDisplay: "0303-9234115",

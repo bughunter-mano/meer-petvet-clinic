@@ -106,7 +106,7 @@ function buildDemoFallback(
         "Call Meer PetVet Clinic immediately while on your way so triage staff can prepare.",
       ],
       recommendedNextStep:
-        "Proceed to Meer PetVet Clinic on Dalazak Road Near Auqaf Plaza, Peshawar immediately or tap 'Send Report to Dr. Meer on WhatsApp' so our emergency team can prepare for your arrival.",
+        "Proceed to Meer PetVet Clinic at Alnoor Plaza, Dilzak Road, near Auqaf Plaza / Sheikh Pansar in Rafiq Town, Peshawar immediately or tap 'Send Report to Dr. Meer on WhatsApp' so our emergency team can prepare for your arrival.",
     };
   }
 

@@ -50,7 +50,12 @@ export function getClinicMedia(): ClinicMedia {
     .map(publicImageUrl)
     .filter((item): item is string => Boolean(item));
 
-  const doctorImage = resolveByBaseName(["dr-meer", "dr-bilal", "bilal"]);
+  const doctorImage = resolveByBaseName([
+    "dr-meer-transparent",
+    "dr-meer",
+    "dr-bilal",
+    "bilal",
+  ]);
   const clinicRoomImage =
     publicImageUrl("904238431422381386.jpg") ||
     publicImageUrl("1111755858048141507.jpg");

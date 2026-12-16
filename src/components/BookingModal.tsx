@@ -4,6 +4,7 @@ import React from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, CalendarCheck } from "lucide-react";
 import { BookingForm, BookingInitialValues } from "./BookingForm";
+import { CLINIC_ADDRESS } from "@/lib/clinic-data";
 
 interface BookingModalProps {
   isOpen: boolean;
@@ -48,7 +49,7 @@ export function BookingModal({
                     Book Clinic Appointment
                   </h2>
                   <p className="text-xs text-slate-500">
-                    Meer PetVet Clinic • Dalazak Road Near Auqaf Plaza, Peshawar
+                    Meer PetVet Clinic • {CLINIC_ADDRESS}
                   </p>
                 </div>
               </div>

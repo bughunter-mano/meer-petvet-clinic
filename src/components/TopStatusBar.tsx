@@ -2,6 +2,7 @@ import React from "react";
 import { MapPin, PhoneCall, Mail } from "lucide-react";
 import { InstagramIcon } from "./SocialIcons";
 import {
+  CLINIC_ADDRESS_SHORT,
   CLINIC_MAPS_URL,
   CLINIC_PHONE_DISPLAY,
   CLINIC_PHONE_RAW,
@@ -27,7 +28,7 @@ export function TopStatusBar() {
             className="inline-flex items-center gap-1.5 text-white/90 transition hover:text-white"
           >
             <MapPin className="h-3.5 w-3.5 text-[#E07A5F]" />
-            <span>Dalazak Road Near Auqaf Plaza, Peshawar</span>
+            <span>{CLINIC_ADDRESS_SHORT}</span>
           </a>
 
           <a

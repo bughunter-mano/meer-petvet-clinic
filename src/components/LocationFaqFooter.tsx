@@ -36,7 +36,7 @@ export function LocationFaqFooter() {
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <span className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-bold text-[#0F4C5C]">
                   <MapPin className="h-4 w-4 text-[#E07A5F]" />
-                  <span>Dalazak Road • Peshawar, KPK</span>
+                  <span>Alnoor Plaza, Rafiq Town • Peshawar, KPK</span>
                 </span>
 
                 <a

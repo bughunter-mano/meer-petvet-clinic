@@ -9,6 +9,7 @@ interface ClinicPhotoProps {
   slotLabel: string;
   fileHint: string;
   className?: string;
+  objectFit?: "cover" | "contain";
 }
 
 export function ClinicPhoto({
@@ -17,6 +18,7 @@ export function ClinicPhoto({
   slotLabel,
   fileHint,
   className = "h-full w-full",
+  objectFit = "cover",
 }: ClinicPhotoProps) {
   const [failed, setFailed] = useState(false);
 
@@ -27,7 +29,7 @@ export function ClinicPhoto({
         src={src}
         alt={alt}
         onError={() => setFailed(true)}
-        className={`object-cover ${className}`}
+        className={`${objectFit === "contain" ? "object-contain" : "object-cover"} ${className}`}
       />
     );
   }
